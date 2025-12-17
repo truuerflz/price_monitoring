@@ -1,0 +1,204 @@
+/* Цветовая схема проекта */
+:root {
+    --color-dark: #1A1A1D;
+    --color-gray: #4E4E50;
+    --color-pink: #F6F282;
+    --color-dark-red: #950740;
+    --color-red: #C3073F;
+    --color-light-gray: #F6F6F6;
+    
+    /* Цвета для категорий */
+    --color-category-electronics: #C3073F;
+    --color-category-appliances: #950740;
+    --color-category-fashion: #F6F282;
+    --color-category-books: #D44D5C;
+    --color-category-sport: #B81D3A;
+}
+
+/* Общие стили */
+body {
+    background-color: var(--color-light-gray);
+    color: var(--color-dark);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Навигация */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.25rem;
+}
+
+/* Карточки */
+.card {
+    border: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.card-header {
+    background: linear-gradient(135deg, var(--color-dark-red) 0%, var(--color-red) 100%);
+    color: white;
+    font-weight: bold;
+}
+
+/* Кнопки */
+.btn-primary {
+    background-color: var(--color-red);
+    border-color: var(--color-red);
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-dark-red);
+    border-color: var(--color-dark-red);
+}
+
+.btn-warning {
+    background-color: var(--color-pink);
+    border-color: var(--color-pink);
+    color: var(--color-dark);
+}
+
+.btn-warning:hover {
+    background-color: #F5E85C;
+    border-color: #F5E85C;
+}
+
+.btn-danger {
+    background-color: var(--color-red);
+    border-color: var(--color-red);
+}
+
+.btn-secondary {
+    background-color: var(--color-gray);
+    border-color: var(--color-gray);
+}
+
+/* Бейджи */
+.badge {
+    padding: 0.35em 0.65em;
+    font-weight: 500;
+}
+
+/* Таблицы */
+.table {
+    background-color: white;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > td {
+    background-color: rgba(0,0,0,0.02);
+}
+
+.table-hover > tbody > tr:hover {
+    background-color: rgba(195, 7, 63, 0.05);
+}
+
+/* Формы */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--color-red);
+    box-shadow: 0 0 0 0.2rem rgba(195, 7, 63, 0.25);
+}
+
+/* Алерты */
+.alert-info {
+    background-color: rgba(195, 7, 63, 0.1);
+    border-color: var(--color-red);
+    color: var(--color-dark-red);
+}
+
+.alert-success {
+    background-color: rgba(149, 7, 64, 0.1);
+    border-color: var(--color-dark-red);
+    color: var(--color-dark-red);
+}
+
+.alert-danger {
+    background-color: rgba(195, 7, 63, 0.1);
+    border-color: var(--color-red);
+    color: var(--color-red);
+}
+
+.alert-warning {
+    background-color: rgba(246, 242, 130, 0.3);
+    border-color: var(--color-pink);
+    color: var(--color-dark);
+}
+
+/* Бейджи категорий */
+.badge-category-1 {
+    background-color: var(--color-category-electronics) !important;
+    color: white !important;
+}
+
+.badge-category-2 {
+    background-color: var(--color-category-appliances) !important;
+    color: white !important;
+}
+
+.badge-category-3 {
+    background-color: var(--color-category-fashion) !important;
+    color: var(--color-dark) !important;
+}
+
+.badge-category-4 {
+    background-color: var(--color-category-books) !important;
+    color: white !important;
+}
+
+.badge-category-5 {
+    background-color: var(--color-category-sport) !important;
+    color: white !important;
+}
+
+/* Футер */
+footer {
+    margin-top: auto;
+    border-top: 1px solid rgba(0,0,0,0.1);
+}
+
+/* График */
+#priceChart {
+    max-height: 400px;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .card {
+        margin-bottom: 1rem;
+    }
+    
+    .display-4 {
+        font-size: 2rem;
+    }
+}
+
+/* Кастомные стили для админки */
+.admin-stats-card {
+    transition: transform 0.2s;
+}
+
+.admin-stats-card:hover {
+    transform: scale(1.05);
+}
+
+/* Стили для списков */
+.list-group-item {
+    border-left: 3px solid transparent;
+    transition: border-color 0.2s;
+}
+
+.list-group-item:hover {
+    border-left-color: var(--color-red);
+    background-color: rgba(195, 7, 63, 0.05);
+}
+
